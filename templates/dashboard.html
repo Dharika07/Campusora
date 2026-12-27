@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard</title><link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body data-page="dashboard">
+  <main>
+    <h1 id="welcome">Welcome</h1>
+    <p id="summary"></p>
+    <div class="grid">
+      <section><h2>Aaj ki classes</h2><div id="classes"></div></section>
+      <section><h2>Pending assignments</h2><div id="pending"></div></section>
+      <section><h2>Attendance</h2><canvas id="attendanceChart"></canvas></section>
+      <section><h2>Assignment progress</h2><canvas id="taskChart"></canvas></section>
+    </div>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <script src="/static/js/script.js"></script>
+</body>
+</html>

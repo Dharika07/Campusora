@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campusora</title><link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body data-page="auth">
+  <main>
+    <section class="narrow">
+      <h1 id="title">Login</h1>
+      <p id="message"></p>
+      <form id="authForm" class="stack">
+        <input name="name" id="name" placeholder="Full name">
+        <input type="email" name="email" placeholder="Email" required>
+        <input type="password" name="password" placeholder="Password" minlength="6" required>
+        <button id="submit">Login</button>
+      </form>
+      <a id="switch" href="/register">Naya account banayein</a>
+    </section>
+  </main>
+  <script src="/static/js/script.js"></script>
+</body>
+</html>

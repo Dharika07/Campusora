@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Timetable</title><link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body data-page="timetable">
+  <main>
+    <h1>Weekly timetable</h1>
+    <form id="addForm" class="row">
+      <select name="day">
+        <option>Monday</option><option>Tuesday</option><option>Wednesday</option>
+        <option>Thursday</option><option>Friday</option><option>Saturday</option><option>Sunday</option>
+      </select>
+      <input type="time" name="time" required>
+      <input name="subject" placeholder="Subject" required>
+      <input name="room" placeholder="Room">
+      <button>Add class</button>
+    </form>
+    <div id="list"></div>
+  </main>
+  <script src="/static/js/script.js"></script>
+</body>
+</html>
